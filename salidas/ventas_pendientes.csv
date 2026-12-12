@@ -1,0 +1,27 @@
+﻿fecha_original,folio,linea,producto_original,cantidad_original,precio_original,fila_excel,archivo,hoja,tienda,fecha,producto,cantidad,precio_clp
+31/04/2026,S-901,1.0,CAF-01,2,$20.000,7,Ventas_Sur.xlsx,Ventas,sur,,CAF-01,2.0,20000.0
+2026-03-29 00:00:00,N-260329-A01,1.0,CAF-99,1,20000.0,7371,Ventas_Norte.xlsx,Detalle,norte,2026-03-29,CAF-99,1.0,20000.0
+2026-05-16 00:00:00,N-260516-A01,1.0,CAF-99,1,20000.0,18847,Ventas_Norte.xlsx,Detalle,norte,2026-05-16,CAF-99,1.0,20000.0
+14/05/2026,S-902,1.0,CAF-99,3,$20.000,8,Ventas_Sur.xlsx,Ventas,sur,2026-05-14,CAF-99,3.0,20000.0
+21/03/2026,S-260321-A01,1.0,CAF-99,1,$20.000,3332,Ventas_Sur.xlsx,Ventas,sur,2026-03-21,CAF-99,1.0,20000.0
+2026-03-05 00:00:00,N-260305-A01,1.0,CAF-01,s/i,20000.0,2075,Ventas_Norte.xlsx,Detalle,norte,2026-03-05,CAF-01,,20000.0
+2026-03-13 00:00:00,N-260313-A01,1.0,CAF-01,s/i,20000.0,3863,Ventas_Norte.xlsx,Detalle,norte,2026-03-13,CAF-01,,20000.0
+2026-03-21 00:00:00,N-260321-A01,1.0,CAF-01,s/i,20000.0,5538,Ventas_Norte.xlsx,Detalle,norte,2026-03-21,CAF-01,,20000.0
+2026-04-14 00:00:00,N-260414-A01,1.0,CAF-01,s/i,20000.0,10854,Ventas_Norte.xlsx,Detalle,norte,2026-04-14,CAF-01,,20000.0
+2026-04-22 00:00:00,N-260422-A01,1.0,CAF-01,s/i,20000.0,12554,Ventas_Norte.xlsx,Detalle,norte,2026-04-22,CAF-01,,20000.0
+13/03/2026,S-260313-A01,1.0,CAF-01,s/i,$20.000,2225,Ventas_Sur.xlsx,Ventas,sur,2026-03-13,CAF-01,,20000.0
+29/03/2026,S-260329-A01,1.0,CAF-01,s/i,$20.000,4452,Ventas_Sur.xlsx,Ventas,sur,2026-03-29,CAF-01,,20000.0
+14/04/2026,S-260414-A01,1.0,CAF-01,s/i,$20.000,6619,Ventas_Sur.xlsx,Ventas,sur,2026-04-14,CAF-01,,20000.0
+22/04/2026,S-260422-A01,1.0,CAF-01,s/i,$20.000,7696,Ventas_Sur.xlsx,Ventas,sur,2026-04-22,CAF-01,,20000.0
+16/05/2026,S-260516-A01,1.0,CAF-01,s/i,$20.000,11694,Ventas_Sur.xlsx,Ventas,sur,2026-05-16,CAF-01,,20000.0
+2026-02-25 00:00:00,N-260225-A01,1.0,CAF-01,1,,362,Ventas_Norte.xlsx,Detalle,norte,2026-02-25,CAF-01,1.0,
+2026-04-06 00:00:00,N-260406-A01,1.0,CAF-01,1,,9093,Ventas_Norte.xlsx,Detalle,norte,2026-04-06,CAF-01,1.0,
+2026-04-30 00:00:00,N-260430-A01,1.0,CAF-01,1,,14533,Ventas_Norte.xlsx,Detalle,norte,2026-04-30,CAF-01,1.0,
+2026-05-08 00:00:00,N-260508-A01,1.0,CAF-01,1,,16756,Ventas_Norte.xlsx,Detalle,norte,2026-05-08,CAF-01,1.0,
+25/02/2026,S-260225-A01,1.0,CAF-01,1,,248,Ventas_Sur.xlsx,Ventas,sur,2026-02-25,CAF-01,1.0,
+05/03/2026,S-260305-A01,1.0,CAF-01,1,,1263,Ventas_Sur.xlsx,Ventas,sur,2026-03-05,CAF-01,1.0,
+06/04/2026,S-260406-A01,1.0,CAF-01,1,,5556,Ventas_Sur.xlsx,Ventas,sur,2026-04-06,CAF-01,1.0,
+30/04/2026,S-260430-A01,1.0,CAF-01,1,,8874,Ventas_Sur.xlsx,Ventas,sur,2026-04-30,CAF-01,1.0,
+08/05/2026,S-260508-A01,1.0,CAF-01,1,,10274,Ventas_Sur.xlsx,Ventas,sur,2026-05-08,CAF-01,1.0,
+15/05/2026,S-903,1.0,ACC-01,1,$18.000,9,Ventas_Sur.xlsx,Ventas,sur,2026-05-15,ACC-01,1.0,18000.0
+15/05/2026,S-903,1.0,ACC-01,2,$18.000,10,Ventas_Sur.xlsx,Ventas,sur,2026-05-15,ACC-01,2.0,18000.0

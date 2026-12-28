@@ -1,0 +1,425 @@
+/* =====================================================================
+   Landing · Librería Aleph — estilos del mini curso
+   Paleta papel/tinta/ámbar + títulos serif (aires de librería clásica).
+   Reto opcional: cambia --acento y --papel y mira cómo se repinta todo.
+   ===================================================================== */
+
+:root {
+  --papel: #f6f3ec;
+  --tarjeta: #ffffff;
+  --tinta: #211d19;
+  --tinta-suave: #6b6257;
+  --linea: #e5ded2;
+  --acento: #b45309;
+  --acento-oscuro: #92400e;
+  --radio: 14px;
+  --serif: Georgia, "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  color: var(--tinta);
+  background: var(--papel);
+  min-height: 100vh;
+}
+
+.landing {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 0 20px 48px;
+}
+
+/* ------------------------------------------------------ encabezado */
+
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 0;
+  background: rgba(246, 243, 236, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--linea);
+}
+
+.marca {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  color: var(--papel);
+  background: var(--tinta);
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  letter-spacing: 0.01em;
+}
+
+.encabezado p {
+  margin: 2px 0 0;
+  color: var(--tinta-suave);
+  font-size: 0.82rem;
+}
+
+.nav {
+  margin-left: auto;
+  display: flex;
+  gap: 22px;
+}
+
+.nav a {
+  color: var(--tinta);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.nav a:hover {
+  color: var(--acento);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.bolsa-chip {
+  flex: none;
+  background: var(--tarjeta);
+  border: 1px solid var(--linea);
+  color: var(--tinta);
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+}
+
+/* ---------------------------------------------------------- héroe */
+
+.heroe {
+  text-align: center;
+  padding: 72px 24px 60px;
+}
+
+.hero-eyebrow {
+  margin: 0 0 14px;
+  font-size: 0.74rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--acento);
+  font-weight: 700;
+}
+
+.heroe h2 {
+  margin: 0 auto 16px;
+  max-width: 640px;
+  font-family: var(--serif);
+  font-size: clamp(2rem, 5vw, 3.1rem);
+  line-height: 1.12;
+}
+
+.hero-bajada {
+  margin: 0 auto 28px;
+  max-width: 520px;
+  color: var(--tinta-suave);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+.hero-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--tinta-suave);
+  font-size: 0.9rem;
+  text-decoration: none;
+  border-bottom: 1px solid var(--linea);
+  padding-bottom: 2px;
+}
+
+.hero-link:hover {
+  color: var(--acento);
+  border-color: var(--acento);
+}
+
+.promo {
+  display: inline-block;
+  margin: 18px 0 0;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: #fdf3dd;
+  border: 1px solid #f0dcae;
+  color: var(--acento-oscuro);
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------- botón */
+
+.boton {
+  cursor: pointer;
+  border: 1px solid var(--linea);
+  background: var(--tarjeta);
+  color: var(--tinta);
+  border-radius: 10px;
+  padding: 9px 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.boton:hover { border-color: var(--acento); color: var(--acento); }
+
+.boton.principal {
+  background: var(--tinta);
+  border-color: var(--tinta);
+  color: var(--papel);
+  font-size: 1rem;
+  padding: 13px 30px;
+  border-radius: 999px;
+}
+
+.boton.principal:hover {
+  background: var(--acento);
+  border-color: var(--acento);
+  color: #fff;
+}
+
+/* ------------------------------------------------- franja de datos */
+
+.stats {
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid var(--linea);
+  border-bottom: 1px solid var(--linea);
+  padding: 22px 0;
+}
+
+.stats div {
+  flex: 1;
+  max-width: 280px;
+  text-align: center;
+  padding: 0 18px;
+}
+
+.stats div + div { border-left: 1px solid var(--linea); }
+
+.stats strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.6rem;
+  color: var(--tinta);
+}
+
+.stats span {
+  font-size: 0.82rem;
+  color: var(--tinta-suave);
+}
+
+/* ------------------------------------------------------- catálogo */
+
+.catalogo { margin-top: 56px; }
+
+.catalogo-cab {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.catalogo h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.5rem;
+}
+
+.catalogo-cab p {
+  margin: 0;
+  color: var(--tinta-suave);
+  font-size: 0.85rem;
+}
+
+/* buscador (T4 · Lección 5): el alumno crea el componente Buscador;
+   este estilo ya está listo para que quede a juego con la landing. */
+.buscador {
+  font-family: inherit;
+  min-width: 220px;
+  padding: 9px 14px;
+  border: 1px solid var(--linea);
+  border-radius: 10px;
+  background: var(--tarjeta);
+  color: var(--tinta);
+  font-size: 0.88rem;
+}
+
+.buscador:focus {
+  outline: none;
+  border-color: var(--acento);
+}
+
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  background: var(--tarjeta);
+  border: 1px solid var(--linea);
+  border-radius: var(--radio);
+  overflow: hidden;
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(33, 29, 25, 0.10);
+}
+
+/* portada "de libro" dibujada solo con CSS; el color según categoría */
+.portada {
+  position: relative;
+  height: 150px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 4px;
+  color: #fff;
+  box-shadow: inset 8px 0 14px -8px rgba(0, 0, 0, 0.5);
+}
+
+.tarjeta[data-cat="Novela"] .portada {
+  background: linear-gradient(150deg, #7c2d12, #b45309);
+}
+
+.tarjeta[data-cat="Poesía"] .portada {
+  background: linear-gradient(150deg, #134e4a, #0f766e);
+}
+
+.tarjeta[data-cat="Infantil"] .portada {
+  background: linear-gradient(150deg, #1e3a8a, #3b82f6);
+}
+
+.tarjeta[data-cat="No ficción"] .portada {
+  background: linear-gradient(150deg, #292524, #78716c);
+}
+
+.portada-titulo {
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.portada-autor {
+  font-size: 0.74rem;
+  opacity: 0.85;
+  letter-spacing: 0.05em;
+}
+
+.portada-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255, 255, 255, 0.93);
+  color: var(--tinta);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+
+.tarjeta-cuerpo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px 18px;
+}
+
+.tarjeta-categoria {
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--acento);
+  font-weight: 700;
+}
+
+.tarjeta h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1rem;
+}
+
+.tarjeta-autor {
+  margin: 0;
+  color: var(--tinta-suave);
+  font-size: 0.83rem;
+}
+
+.tarjeta-fila {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 12px;
+}
+
+.tarjeta-precio {
+  font-weight: 700;
+  font-size: 1.02rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------------------------------------------------------- pie */
+
+.pie {
+  margin-top: 64px;
+  background: var(--tinta);
+  color: #d6d0c6;
+  text-align: center;
+  padding: 34px 20px 30px;
+  border-radius: var(--radio);
+}
+
+.pie-marca {
+  margin: 0 0 8px;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  color: #fff;
+}
+
+.pie p {
+  margin: 0 0 6px;
+  font-size: 0.85rem;
+}
+
+.pie-nota {
+  margin-top: 14px;
+  color: #8f8779;
+  font-size: 0.78rem;
+}
+
+/* ------------------------------------------------------ pantallas chicas */
+
+@media (max-width: 720px) {
+  .nav { display: none; }
+
+  .stats { flex-direction: column; gap: 14px; }
+
+  .stats div + div {
+    border-left: none;
+    border-top: 1px solid var(--linea);
+    padding-top: 14px;
+  }
+}
